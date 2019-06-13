@@ -1,6 +1,6 @@
 Welcome to the demo-repo wiki!
 
-JDK 8:
+# Developer References
 
 [Java™ Platform, Standard Edition 8 API Specification](https://docs.oracle.com/javase/8/docs/api/)
 
