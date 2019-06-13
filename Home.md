@@ -1,6 +1,6 @@
 Welcome to the demo-repo wiki!
 
-# Developer References
+# Developer Resources
 
 [Java Standard Edition 8 API Specification](https://docs.oracle.com/javase/8/docs/api/)
 
