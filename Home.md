@@ -14,6 +14,6 @@ Welcome to the demo-repo wiki!
 
 [JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
 
-[JavaScript Elements](https://developer.mozilla.org/en-US/docs/Web/API/Element/innerHTML)
+[JavaScript Elements](https://developer.mozilla.org/en-US/docs/Web/API/Element)
 
 [GitHub For Beginners](https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/)
