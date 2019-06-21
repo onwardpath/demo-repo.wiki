@@ -18,6 +18,7 @@ Welcome to the demo-repo wiki!
 * [MySQL Tutorial](http://www.mysqltutorial.org/basic-mysql-tutorial.aspx)
 ## Client Side Styling
 * [Bootstrap Documentation](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
+* [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/#flexbox-background)
 ## Client Side Scripting
 * [JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
 * [JavaScript Elements](https://developer.mozilla.org/en-US/docs/Web/API/Element)
