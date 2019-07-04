@@ -12,15 +12,15 @@ Columns:
 Example:
 Visitor John visits acmeinc.com home page. The GeoSmart JavaScript code is called from the homepage. The GeoSmart Web Service should log the following entries into the Visitor table:
 
-`ip                 cookie          attribute             value`
-`172.192.34.34      asdg7863sde     Browser Family        Safari `
+ip                 cookie          attribute             value
+172.192.34.34      asdg7863sde     Browser Family        Safari
 
 Apart from HTTP Header Information, the following additional custom information should be stored:
 
-`session_id = <timestamp>+<ipaddress>`
-`page_url`
-`page_enter_time`
-`page_exit_time`
+session_id = <timestamp>+<ipaddress>
+page_url
+page_enter_time
+page_exit_time
 
 
 
