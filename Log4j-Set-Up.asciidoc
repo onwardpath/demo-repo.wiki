@@ -9,6 +9,9 @@ If you are using Maven 2 for your project, you do not need to download the binar
 </dependency>
 
 Step 2 - Import the jar file into your web project
+
 If your using Maven 2, you can skip this step; after declaring the dependency, Maven will put the jar file in the proper place automatically when you build.
+
 Import the log4j jar file into your project WEB-INF/lib directory so that it will be on the classpath for your web application.
+
 http://www.java2s.com/Code/Jar/l/Downloadlog4j1217jar.htm
