@@ -5,10 +5,12 @@ If you are using Maven 2 for your project, you do not need to download the binar
 	<artifactId>log4j</artifactId>
 	<version>1.2.17</version>
 </dependency>
+
 Step 2 - Import the jar file into your web project
 If your using Maven 2, you can skip this step; after declaring the dependency, Maven will put the jar file in the proper place automatically when you build.
 Import the log4j jar file into your project WEB-INF/lib directory so that it will be on the classpath for your web application.
 http://www.java2s.com/Code/Jar/l/Downloadlog4j1217jar.htm
+
 Step 3 - Create Log4j Properties file
 •	In Eclipse, right click on the src folder
 •	Select New -> Others -> file 
@@ -31,7 +33,9 @@ Step 3 - Create Log4j Properties file
 •	
 •	Make sure before you commit in GitHub log file location need to be changed to server location
 
-•	Step 5 - Put logging code in your classes
+
+Step 4 - Put logging code in your classes
+
 The last thing you need to do is drop some logging code in a class and test this whole setup.
 Add the following to the imports section of your java code:
 import org.apache.log4j.Logger;
@@ -55,5 +59,7 @@ format to store logger in our application
 logger.info('['+orgname+']' + '['+ username + ']' + "Redirect Saved in db for experience id = " + experience_id);
 Expected Output will be 
 2020-01-30 15:57:15 UTC INFO  ExperienceController:130 - [zomato][Bala Murugan]Redirect Saved in db for experience id = 413
-Step 6 - Run your app and make sure it works
+
+
+Step 5 - Run your app and make sure it works
 Finally, run your app and make sure it works. You should see log lines in your file where you setup your appender. If it doesn't work, just review these steps a little more carefully and fiddle with it.
