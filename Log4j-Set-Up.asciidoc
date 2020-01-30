@@ -15,3 +15,26 @@ If your using Maven 2, you can skip this step; after declaring the dependency, M
 Import the log4j jar file into your project WEB-INF/lib directory so that it will be on the classpath for your web application.
 
 http://www.java2s.com/Code/Jar/l/Downloadlog4j1217jar.htm
+
+
+Step 3 - Create Log4j Properties file
+
+•	In Eclipse, right click on the src folder
+•	Select New -> Others -> file 
+•	Create file with name log4j.properties and add below property setting in file
+•	# Root logger option
+•	log4j.rootLogger=INFO, file
+•	
+•	# Direct log messages to a log file
+•	log4j.appender.file=org.apache.log4j.RollingFileAppender
+•	
+•	#Redirect to Tomcat logs folder
+•	#log4j.appender.file.File=${catalina.home}/logs/logging.log
+•	
+•	log4j.appender.file.File=C:\\log\\webpersonifyem.log
+•	#log4j.appender.file.File=C:\\Program Files\\Apache Software Foundation\\Tomcat 7.0\\geologs\\webpersonifyem.log
+•	log4j.appender.file.MaxFileSize=10MB
+•	log4j.appender.file.MaxBackupIndex=10
+•	log4j.appender.file.layout=org.apache.log4j.PatternLayout
+•	log4j.appender.file.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss} UTC %-5p %c{1}:%L - %m%n
+
