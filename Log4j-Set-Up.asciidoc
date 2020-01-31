@@ -1,3 +1,40 @@
+What is logging good for ?
+
+Tracing program execution during development
+Debugging
+Providing an audit trail for a program
+Recording soft-errors (lost connections, etc.) for monitoring performance and troubleshooting
+A logging framework lets you use different  logging levels
+
+Adding logging code
+
+Replaces System.out.println() calls throughout
+Utility of logging code is improved if it’s consistent—logs can be searched.
+Five recognized message priorities
+ DEBUG,INFO,WARN,ERROR ,FATAL
+
+
+Installing Log4J
+
+Download a zip or compressed tarfile from: Apache.org website
+Uncompress to a local directory
+In your Eclipse project’s properties
+Locate Java Build Path
+On Libraries page, click on Add External Jars
+Browse for your Log4J directory, and locate the log4J Jar file in the /dist/lib directory
+Press Open, followed by OK
+
+Create a Log4J configuration file
+
+The easiest way to configure Log4J is to add a log4j.properties file to your source directory.
+There are many options available which we won’t cover here, but essentially you need to define:
+A logger
+An appender
+A pattern layout
+The following example uses the default root logger, appends to the console and prints the date, time, message priority, thread and message
+
+Log4j Set up Process
+
 Step 1 - Download the Log4j library
 
 If you are using Maven 2 for your project, you do not need to download the binary. You can simply declare it as a dependency in your Maven 2 pom.xml and Maven will grab the library for you. Declare it as follows
@@ -54,26 +91,17 @@ static Logger log = Logger.getLogger(MyClassName.class);
 Throw some logging statements in your code somewhere where you know they'll be fired right away when you run your app. 
 
 For example:
-log.trace("Hello World!");
+log.trace("Hello");
 
-log.debug("How are you today?");
+log.debug("Hello");
 
-log.info("I am fine.");
+log.info("Hello");
 
-log.error("I am programming.");
+log.error("Hello");
 
-log.warn("I love programming.");
+log.warn("Hello");
 
-log.fatal("I am now dead. I should have been a movie star.");
-
-
-format to store logger in our application
-
-logger.info('['+orgname+']' + '['+ username + ']' + "Redirect Saved in db for experience id = " + experience_id);
-
-Expected Output will be 
-
-2020-01-30 15:57:15 UTC INFO  ExperienceController:130 - [zomato][Bala Murugan]Redirect Saved in db for experience id = 413
+log.fatal("Hello");
 
 
 Step 6 - Run your app and make sure it works
