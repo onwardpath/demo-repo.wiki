@@ -9,7 +9,9 @@ Note: To display exact timezone value for the corresponding city then we will ha
 For Ex: Value to be displayed as 
 * (OffSet Value) Display Location (Timezoneid)
 * (UTC +5.30) New Delhi (IST)
-•	Once user selects the corresponding timezone value we will save the timezone details into the respected experience id along with startdate and enddate. 
+•	Once user selects the corresponding timezone value we will save the timezone details into the respected experience id along with startdate and enddate.
+
+![timezonelocal](https://user-images.githubusercontent.com/54889782/73653569-7555cd80-46af-11ea-9307-33f8e992a0af.png) 
 
 
 ![timezone](https://user-images.githubusercontent.com/54889782/73267052-3bdc1880-41fe-11ea-8ea9-04f5373ac45a.png)
