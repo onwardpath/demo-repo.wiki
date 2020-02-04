@@ -4,8 +4,8 @@
 2.	To Block all subpages of URL
 
 **Use Cases:**
-1.	User need to block the particular URL coming from particular geo location, i.e., segment (Geo)
-2.	In case if user is been visited the websites more than certain times, website URL should blocked, i.e., segment (Behaviour)
+1.	User need to block a particular URL for particular Geo location, i.e., segment (Geo)
+2.	In case if user has been visited the websites more than certain times, website URL should be blocked, i.e., segment (Behaviour)
 
 **Design for Block Experience:**
  
