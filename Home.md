@@ -17,6 +17,7 @@ Welcome to the demo-repo wiki!
 * [MySQL 8.0 Reference Manual  /  SQL Statement Syntax](https://dev.mysql.com/doc/refman/8.0/en/sql-syntax.html)
 * [MySQL Tutorial](http://www.mysqltutorial.org/basic-mysql-tutorial.aspx)
 ## Client Side Styling
+* [Keen - Bootstrap Admin Theme](https://keenthemes.com/keen/)
 * [Bootstrap Documentation](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
 * [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/#flexbox-background)
 * [Code Pen - Online Editor for HTML, CSS & JS](https://codepen.io/pen/)
