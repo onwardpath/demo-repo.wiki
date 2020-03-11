@@ -17,4 +17,15 @@ Default URL:  http://localhost:9000/
 ## Configure Sonarqube in maven project:
 1. Go to the Eclipse Maven project and open the pom.xml for the project. In the pom.xml add the below profile into it.
 **Note:** Change sonar.host.url value to your server address or keep localhost
+![image](https://user-images.githubusercontent.com/54889782/76411258-6e5d6180-63b7-11ea-862e-36204faf59c4.png)
+2. Now run the maven project using the below maven command.
+Command to execute: mvn clean verify sonar:sonar
+=> In some situations you may want to run the sonar:sonar goal as a dedicated step. Be sure to use install as first step for multi-module projects
+Now command to execute as: mvn clean install
+			   mvn sonar:sonar
+3. Once build successful we should be able to see the below output in console.
+Run the highlighted URL to verify the analysis for our code.
+![image](https://user-images.githubusercontent.com/54889782/76411450-d8760680-63b7-11ea-9547-5b0a8af07e69.png)
+
+
 
