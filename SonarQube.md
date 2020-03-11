@@ -27,5 +27,9 @@ Now command to execute as: mvn clean install
 Run the highlighted URL to verify the analysis for our code.
 ![image](https://user-images.githubusercontent.com/54889782/76411450-d8760680-63b7-11ea-9547-5b0a8af07e69.png)
 
+4.In the generated URL,report will be displayed in the below format.
+![image](https://user-images.githubusercontent.com/54889782/76411597-24c14680-63b8-11ea-84a0-26bb02a36aa4.png)
+
+
 
 
