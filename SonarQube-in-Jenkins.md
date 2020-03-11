@@ -31,6 +31,11 @@ Login with Jenkins Username/Password: YourUsername/*****
 ![image](https://user-images.githubusercontent.com/54889782/76417226-84bcea80-63c2-11ea-9053-3085a0337c89.png)
 ![image](https://user-images.githubusercontent.com/54889782/76417306-a7e79a00-63c2-11ea-8d68-39a653dce25e.png)
 
+**NOTE:BELOW IS THE GITHUB LOCATION WHERE YOU CAN GET THE SAMPLE MAVEN PROJECT WITH CONFIGURING SONARQUBE.**
+https://github.com/onwardpath/sonarqube/
+***
+
+
 
 
 
